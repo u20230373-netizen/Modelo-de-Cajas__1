@@ -1,0 +1,32 @@
+h1 {
+    font-size: 3vmax;
+    border-style: solid;
+    padding: 20px;
+    margin: 20px;
+    background-image: url("c:\Users\PC\Downloads\CSS\IMAGENES\vector-NOV-2020-102_generated.jpg");
+    text-align: center;
+}
+
+p {
+    font-size: 1.5em;
+    line-height: 50px;
+    background-color: azure;
+    border-style: solid;
+    border-width: 5px;
+    padding: 20px;
+    margin: 20px;
+}
+
+strong {
+    font-size: 100%;
+}
+
+div {
+    font-size: 1.5em;
+    background-color: rgba(98, 243, 14, 0.849);
+    border-style: solid; color: rgb(255, 16, 68);
+    border-width: 5px;
+    padding: 20px;
+    margin: 20px;
+    
+}
